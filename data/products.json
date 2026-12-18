@@ -1,0 +1,17 @@
+[
+    {
+        "product_name": "SmartBite",
+        "description": "An offline AI-powered food recommendation system that suggests personalized recipes based on available ingredients.",
+        "tone": "Witty"
+    },
+    {
+        "product_name": "EcoBottle",
+        "description": "A reusable stainless steel water bottle designed to keep beverages cold for 24 hours and hot for 12 hours.",
+        "tone": "Professional"
+    },
+    {
+        "product_name": "FitTrack",
+        "description": "A smart fitness tracking application that monitors daily physical activity, tracks fitness progress, and helps users achieve their health goals.",
+        "tone": "Friendly"
+    }
+]
